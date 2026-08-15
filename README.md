@@ -1,3 +1,5 @@
+
+
 ## [cAdvisor](./cAdvisor/)
 참고 : [cAdvisor Github](https://github.com/google/cadvisor/tree/master/deploy/kubernetes)
 
@@ -5,6 +7,7 @@
 
 [cAdvisor가 제공하는 매트릭 정보에 대한 리스트](https://github.com/google/cadvisor/blob/master/docs/storage/prometheus.md)
 
+cAdvisor의 ```/metrics``` 엔드포인트는 NodePort `30003`(포트 `8080`)을 통해 접근할 수 있다.
 
 아래와 같이 적용한다.
 
